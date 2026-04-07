@@ -1,10 +1,4 @@
 # =========================
-# STEP 0: INSTALL PACKAGES
-# =========================
-# Run this in terminal:
-# pip install fastapi uvicorn python-multipart sqlalchemy passlib[bcrypt] python-jose sentence-transformers faiss-cpu PyMuPDF
-
-# =========================
 # STEP 1: MAIN APP
 # =========================
 from fastapi import FastAPI, UploadFile, File, Depends, HTTPException
